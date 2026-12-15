@@ -17,7 +17,7 @@
 </em> 
 <em>
 <h3 align="center"> • Passionate about building web apps </h3>
-<h4 align="center">• 7.2+ years of experience</h4>
+<h4 align="center">• 7.3+ years of experience</h4>
 </em>
 </p>
 
@@ -30,7 +30,7 @@
 ## 🔭 About Me
 
 I’m `Madhukar Barad`, a software developer specializing in front‐end and full‐stack web technologies.  
-With over **6.9 years of experience** in building production‐grade applications, I’ve worked on React, Vue, Node.js, and Java/Spring Boot.
+With over **7.3 years of experience** in building production‐grade applications, I’ve worked on React, Vue, Node.js, and Java/Spring Boot.
 
 🚀 Passionate Java Full Stack Developer with 6+ years of experience building scalable, high-performance web applications and APIs. Skilled in Java, Spring Boot, React, Node.js, and cloud platforms like AWS & Azure. I specialize in delivering end-to-end solutions that solve real-world problems and enhance user experience.
 
